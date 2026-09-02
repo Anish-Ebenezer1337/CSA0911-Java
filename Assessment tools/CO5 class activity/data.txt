@@ -1,0 +1,3 @@
+Welcome to Java File Handling.
+This program uses FileWriter to write data.
+Then FileReader is used to read and display the content.

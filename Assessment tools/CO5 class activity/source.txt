@@ -1,0 +1,3 @@
+Java file handling is useful.
+This program counts characters and lines.
+Each line in this file is counted.
